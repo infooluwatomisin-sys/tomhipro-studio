@@ -12,4 +12,4 @@ The portfolio of Tomhipro Studio, showcasing website design, brand identity and 
 
 ## Built with
 
-A single HTML page with hand written CSS and JavaScript, hosted on Vercel.
+A single HTML page with hand written CSS and JavaScript, hosted on Vercel. 
