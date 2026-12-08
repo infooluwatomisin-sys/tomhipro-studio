@@ -347,7 +347,7 @@ button{font:inherit;color:inherit}
       <div class="section-head">
         <div>
           <h2 class="serif section-title">Selected works <svg class="sparkle" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></h2>
-          <p class="section-lead">Live websites, website concepts, logos and full brand identities. Tap any piece to see it up close.</p>
+          <p class="section-lead">Live websites, website concepts, logos, brand identities and book cover mockups. Tap any piece to see it up close.</p>
         </div>
       </div>
       <div class="filters" id="filters" role="tablist" aria-label="Filter work"></div>
@@ -572,19 +572,38 @@ const brand = {
          [8,"Embossed Floral","A floral mark pressed into textured paper."] ]
 };
 
+const books = [
+  ["Entering the Imaginal Realm","A forest photo cover in deep purple and gold for a guide titled “A doorway to wisdom and imagination”."],
+  ["Cultivating the Soil Within","A rich purple gradient cover for a guide on five inner conditions for a regenerative garden."],
+  ["Temenos","A woodland photo cover for a guide on cultivating sacred ground."],
+  ["Living Life as a River's Flow","A purple gradient cover exploring movement, intimacy, stillness and transparency."],
+  ["The Art of Holding Space","An oak tree photo cover for a practice guide for facilitators and coaches."],
+  ["Seven Stages of Evolving Leadership Consciousness","A purple gradient cover for a map of leadership consciousness."],
+  ["Twilight Zone: Liminality and the Imaginal","A sunlit forest photo cover on archetypal powers for wisdom work."],
+  ["Ten Meta-Competencies for Future-fit Leadership","A purple gradient cover for three meta-competencies and seven future-fit competencies."],
+  ["Rebirth","A campfire photo cover on welcoming the Higher Self."],
+  ["The Five E Dynamics of Becoming","A purple gradient cover for five dynamics of becoming."],
+  ["Quantum Complexity","A sunset and rainbow photo cover on navigating the metacrisis beyond separation."],
+  ["The Microcosmic Orbit Practice","A purple gradient cover for a Tai Chi breathing practice for coherence."],
+  ["Three Lenses of Awareness","A purple gradient cover for a three lens model of awareness."],
+  ["Three Levels of Self-Awareness and Systemic Awareness","A purple gradient cover for a coaching frame for inner and systemic awareness."]
+];
+
 const groups = [
   { id:"web", label:"Websites" },
   { id:"concept", label:"Website concepts" },
   { id:"kit", label:"Brand identity" },
   { id:"luxe", label:"Logo signage" },
   { id:"mini", label:"Minimal logos" },
-  { id:"mark", label:"Logomarks" }
+  { id:"mark", label:"Logomarks" },
+  { id:"book", label:"Book covers" }
 ];
 
 const items = [
   ...projects.map(p => ({ g:"web", title:p.name, tag:p.cat, img:p.img, pos:"top", desc:p.desc, facts:p.facts, url:p.url })),
   ...concepts.map(([name, tag, desc], i) => ({ g:"concept", title:name, tag, img:`images/portfolio_${i+1}.jpg`, pos:"top", desc })),
-  ...Object.entries(brand).flatMap(([g, list]) => list.map(([n, title, desc]) => ({ g, title, tag:groups.find(x => x.id === g).label, img:`images/brand/${g}-${n}.jpg`, pos:"center", desc })))
+  ...Object.entries(brand).flatMap(([g, list]) => list.map(([n, title, desc]) => ({ g, title, tag:groups.find(x => x.id === g).label, img:`images/brand/${g}-${n}.jpg`, pos:"center", desc }))),
+  ...books.map(([title, desc], i) => ({ g:"book", title, tag:"Book covers", img:`images/books/cover-${String(i+1).padStart(2,'0')}.jpg`, pos:"center", desc }))
 ];
 
 // "All" interleaves the groups so the first screen shows a mix of everything
