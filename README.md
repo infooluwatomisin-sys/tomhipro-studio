@@ -1,15 +1,9 @@
-# Tomhipro Studio
+# Adeosun Tomisin Design Portfolio
 
-The portfolio of Tomhipro Studio, showcasing website design, brand identity and logo work.
+The design portfolio of Adeosun Tomisin, covering graphics, logos, brand identities, book covers and more.
 
-**Live site:** https://tomhipro-studio.vercel.app
-
-## What you will find
-
-* Website projects built for clients across hair, beauty, barbering, baking and pet care brands
-* Logo and brand identity pieces
-* Website concept designs
+**Live site:** https://adeosun-tomisin-design-portfolio.vercel.app
 
 ## Built with
 
-A single HTML page with hand written CSS and JavaScript, hosted on Vercel. 
+A single HTML page with hand written CSS and JavaScript, hosted on Vercel.
